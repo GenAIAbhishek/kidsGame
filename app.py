@@ -751,7 +751,7 @@ with st.sidebar:
     if st.button("🔄 Reset Coins", use_container_width=True, key="sb_reset"):
         st.session_state.coins = 0; st.rerun()
     st.markdown("---")
-    st.image("Dotnetabhishekai.png", width=80)
+   
 
 # ── Menu ──
 if _session_expired:
@@ -793,12 +793,11 @@ elif st.session_state.mode in GAMES:
 
 # ── Footer ──
 import os as _os
-_logo_path = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "Dotnetabhishekai.png")
+
 st.markdown("---")
 _fc1, _fc2, _fc3 = st.columns([1, 1, 1])
 with _fc2:
-    if _os.path.exists(_logo_path):
-        st.image(_logo_path, width=120)
+   
     st.markdown("""
     <div style="text-align:center; color:#636e72; font-size:14px;">
         Made with ❤️ by <b>GenAIAbhishek</b>
