@@ -801,6 +801,6 @@ with _fc2:
         st.image(_logo_path, width=120)
     st.markdown("""
     <div style="text-align:center; color:#636e72; font-size:14px;">
-        Made with ❤️ by <b>dotnetabhishekai</b>
+        Made with ❤️ by <b>GenAIAbhishek</b>
     </div>
     """, unsafe_allow_html=True)
